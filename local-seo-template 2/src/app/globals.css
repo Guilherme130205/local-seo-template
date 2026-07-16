@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+/* Anchor targets sit below the landing page's sticky navbar. */
+[id] {
+  scroll-margin-top: 5rem;
+}
+
+::selection {
+  background-color: color-mix(in oklab, var(--color-cyan-500) 30%, transparent);
+  color: var(--color-white);
+}
